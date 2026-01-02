@@ -44,15 +44,6 @@ Model Persistence: Saves both model and preprocessing pipeline using Joblib.
 
 Inference: Loads saved files and predicts house prices for unseen data.
 
-📂 File Structure
-│
-├── main.py                # Main project script
-├── housing.csv            # Dataset
-├── input.csv              # Test data (for predictions)
-├── output.csv             # Predictions output file
-├── model.pkl              # Saved Random Forest model
-├── pipeline.pkl           # Saved preprocessing pipeline
-└── README.md              # Project documentation
 
 ⚡ How to Run
 
