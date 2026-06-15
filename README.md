@@ -1,80 +1,94 @@
-California Housing Price Prediction Model
-📌 Overview
+# House Price Prediction
 
-This project is a Machine Learning model built to predict median house prices in California based on various housing and geographical features.
-It demonstrates an end-to-end ML workflow — from data preprocessing and feature engineering to model training, evaluation, and deployment-ready inference.
+A Machine Learning project that predicts house prices based on various housing features using regression techniques. The model is trained on housing datasets to estimate property prices accurately and assist in data-driven real estate analysis.
 
-🚀 Features
+## Features
 
-📊 Exploratory Data Analysis (EDA): Understand trends and correlations in the California housing dataset.
+* Predicts house prices using machine learning algorithms
+* Data preprocessing and feature engineering
+* Model training and evaluation
+* CSV dataset handling and analysis
+* Easy-to-use prediction interface
 
-🧹 Data Preprocessing Pipeline: Handles missing values, scales numerical data, and encodes categorical attributes automatically.
+## Tech Stack
 
-🌲 Model Training: Uses a Random Forest Regressor for accurate and robust predictions.
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Jupyter Notebook
 
-⚙️ Scikit-learn Pipelines: Ensures a clean, modular, and reproducible ML workflow.
+## Dataset
 
-💾 Model Saving & Loading: Uses Joblib to save and reuse the trained model without retraining.
+The project uses housing datasets containing various property attributes such as:
 
-📈 Automated Inference: Loads new data (input.csv) and outputs predictions (output.csv).
+* Area
+* Number of bedrooms
+* Bathrooms
+* Location features
+* Other housing characteristics
 
-🧠 Technologies Used
+## Project Structure
 
-Python 🐍
+```text
+House_Price_Prediction/
+│
+├── housing.csv           # Housing dataset
+├── input.csv             # Input data for prediction
+├── main.py               # Model training and prediction
+├── main_old.py           # Previous implementation
+└── README.md
+```
 
-Pandas, NumPy
+## Workflow
 
-Scikit-learn
+1. Load and preprocess the housing dataset.
+2. Handle missing values and encode features.
+3. Split data into training and testing sets.
+4. Train the machine learning model.
+5. Evaluate model performance using metrics.
+6. Predict house prices for new input data.
 
-Joblib
+## Installation
 
-Matplotlib / Seaborn (optional for EDA)
+### Clone the Repository
 
-🧩 Project Workflow
+```bash
+git clone <repository_url>
+cd House_Price_Prediction
+```
 
-Data Loading: Reads the California housing dataset (housing.csv).
+### Install Dependencies
 
-Stratified Sampling: Maintains balanced income categories in train/test sets.
-
-Pipeline Creation: Prepares numerical and categorical data using ColumnTransformer.
-
-Model Training: Fits a RandomForestRegressor on processed data.
-
-Model Persistence: Saves both model and preprocessing pipeline using Joblib.
-
-Inference: Loads saved files and predicts house prices for unseen data.
-
-
-⚡ How to Run
-
-Clone the repository:
-
-git clone https://github.com/yourusername/california-housing-ml.git
-cd california-housing-ml
-
-
-Install dependencies:
-
+```bash
 pip install -r requirements.txt
+```
 
+### Run the Project
 
-Run the project:
-
+```bash
 python main.py
+```
 
+## Machine Learning Pipeline
 
-View predictions in:
+* Data Cleaning
+* Feature Engineering
+* Train-Test Split
+* Model Training
+* Performance Evaluation
+* Price Prediction
 
-output.csv
+## Future Improvements
 
-📊 Results
+* Deploy as a web application using Streamlit
+* Integrate advanced regression models
+* Add interactive visualizations
+* Support real-time predictions
 
-The model predicts median house values for California districts using features like:
+## Author
 
-Median income
+**Parmpreet Kaur**
 
-Housing median age
-
-Total rooms, bedrooms, population
-
-Latitude, longitude, and ocean proximity
+Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI.
